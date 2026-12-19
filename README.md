@@ -6,7 +6,7 @@
 
 I make small developer tools, procedural 3D assets and Roblox games, and I'm working toward data science.
 
-Most of my recent code was written with AI coding agents (Claude Code and Codex) under my direction. I set the scope, write the specifications, review what comes back, and test it until I trust it. I'm also building my own programming fundamentals in Python and JavaScript so I depend less on the agents.
+Most of my recent code was written with AI coding agents (Claude Code and Codex) under my direction. I set the scope, write the specifications, review what comes back and run the tests. I'm also building my own programming fundamentals in Python and JavaScript so I depend less on the agents.
 
 ### Featured work
 
@@ -21,8 +21,8 @@ Each repository says what I did, what the AI wrote, and what isn't verified yet.
 
 ### What I work with
 
-**Regularly:** Luau and Roblox Studio · Blender (scripted) · Git · Claude Code and Codex<br>
-**Comfortable, still growing:** Python · HTML and CSS · webhook and automation platforms<br>
+**Regularly:** Luau and Roblox Studio · Blender (scripted) · Git and GitHub · Claude Code and Codex<br>
+**Read and review well, still learning to write:** Python · HTML and CSS · webhooks and automation platforms<br>
 **Learning now:** JavaScript · pandas and NumPy · SQL · statistics
 
 ### How I work with AI agents
@@ -30,7 +30,7 @@ Each repository says what I did, what the AI wrote, and what isn't verified yet.
 1. **Specify:** write down the behaviour, the limits and what's out of scope before any code exists.
 2. **Review:** read the output and look for invented APIs, silent failures and claims nobody tested.
 3. **Verify:** run the tests, break the code on purpose, and check renders against references.
-4. **Record:** note what's proven and what isn't, so the next session starts from facts.
+4. **Record:** note what has been proven and what hasn't.
 
 ### Right now
 
