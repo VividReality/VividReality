@@ -6,7 +6,7 @@
 
 I make small developer tools, procedural 3D assets and Roblox games, and I'm working toward data science.
 
-Most of my recent code was written with AI coding agents (Claude Code and Codex) under my direction. I set the scope, write the specifications, review what comes back and run the tests. I'm also building my own programming fundamentals in Python and JavaScript so I depend less on the agents.
+Most of my recent code was written with AI coding agents (Claude Code and Codex) under my direction. I set the scope, write the specifications, review what comes back and check the test results. I'm also building my own programming fundamentals in Python and JavaScript so I depend less on the agents.
 
 ### Featured work
 
